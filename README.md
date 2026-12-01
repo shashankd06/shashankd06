@@ -20,7 +20,7 @@ looking for: AI research and AI & data engineering internships
 
 ## `~ $ ls projects --pinned`
 
-<img src="assets/project-map.svg" width="100%" alt="Map of six pinned projects">
+<img src="assets/project-map-vector-search.svg" width="100%" alt="Six-project map showing LLM Gateway linked to Filtered Vector Search Planner by vector search">
 
 | # | Project | In one line | Highlight |
 |:-:|---|---|---|

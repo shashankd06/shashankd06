@@ -27,9 +27,9 @@ looking for: AI research and AI & data engineering internships
 | 01 | [**LLM Gateway**](https://github.com/shashankd06/LLM-Gateway) | OpenAI-style gateway with caching, limits and routing | **222** tests in recorded run |
 | 02 | [**IntentDesk**](https://github.com/shashankd06/support-ticket-classification-distilbert) | Banking support intent classification | **89.60%** test accuracy |
 | 03 | [**PacketWarden**](https://github.com/shashankd06/PacketWarden-Python-Firewall-Engine) | Offline firewall and intrusion analysis for captures | **21** tests, CI |
-| 04 | [**Payment Ledger**](https://github.com/shashankd06/idempotent-payment-ledger-api) | Double-entry transfers over a REST API | **50**-request concurrency test |
+| 04 | [**Filtered Vector Search Planner**](https://github.com/shashankd06/Filtered-Vector-Search-Planner) | Chooses a search strategy for filtered nearest-neighbor queries | **3.04×** throughput at **100%** recall@10 on held-out SIFT100k |
 | 05 | [**Job Tracker**](https://github.com/shashankd06/job-tracker) | Kanban board for job applications | Full-stack web app |
-| 06 | [**Filtered Vector Search Planner**](https://github.com/shashankd06/Filtered-Vector-Search-Planner) | Chooses a search strategy for filtered nearest-neighbor queries | **3.04×** throughput at **100%** recall@10 on held-out SIFT100k |
+| 06 | [**Payment Ledger**](https://github.com/shashankd06/idempotent-payment-ledger-api) | Double-entry transfers over a REST API | **50**-request concurrency test |
 
 ## `~ $ git log --projects`
 

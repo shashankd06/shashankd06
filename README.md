@@ -29,7 +29,7 @@ looking for: AI research and AI & data engineering internships
 | 03 | [**PacketWarden**](https://github.com/shashankd06/PacketWarden-Python-Firewall-Engine) | Offline firewall and intrusion analysis for captures | **21** tests, CI |
 | 04 | [**Payment Ledger**](https://github.com/shashankd06/idempotent-payment-ledger-api) | Double-entry transfers over a REST API | **50**-request concurrency test |
 | 05 | [**Job Tracker**](https://github.com/shashankd06/job-tracker) | Kanban board for job applications | Full-stack web app |
-| 06 | [**Hospital System**](https://github.com/shashankd06/SE-Mini-Project_Team-H-12) | Role-based hospital workflows in the terminal | Team of 4 |
+| 06 | [**Filtered Vector Search Planner**](https://github.com/shashankd06/Filtered-Vector-Search-Planner) | Chooses a search strategy for filtered nearest-neighbor queries | **3.04×** throughput at **100%** recall@10 on held-out SIFT100k |
 
 ## `~ $ git log --projects`
 
@@ -49,6 +49,18 @@ client → API key + limits → exact cache → semantic cache (pgvector)
 - Two-tier model routing with fallback, retries and circuit breakers
 - Recorded full-stack run: **222** tests passed against PostgreSQL + pgvector, 99.38% combined line and branch coverage
 - `FastAPI` `PostgreSQL` `pgvector` `Ollama` `sentence-transformers` `Docker`
+
+## `~ $ cat vector-search-planner.md`
+
+**[Filtered Vector Search Planner](https://github.com/shashankd06/Filtered-Vector-Search-Planner)** · personal project
+
+```text
+query + filter → estimate selectivity → choose a search strategy → top matches
+```
+
+- Chooses among exact pre-filtering, HNSW post-filtering, and filtering during graph traversal
+- Measured **3.04×** throughput over the fastest qualifying fixed plan tested, with **100% recall@10** on a held-out SIFT100k workload
+- `Python` `FAISS` `hnswlib` `pgvector`
 
 ## `~ $ cat intentdesk.md`
 
